@@ -1,0 +1,10 @@
+package exercicioderepeticao;
+
+public class EX05 {
+    static void main() {
+        for (int numero = 2; numero <= 50; numero += 2) {
+            System.out.print(numero + " ");
+        }
+
+    }
+}
